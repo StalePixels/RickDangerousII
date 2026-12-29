@@ -1,0 +1,29 @@
+# The end after all five levels: the bonus, then the text.
+0  watch room 1
+0  watch level 1
+0  watch levels_done 1
+0  watch lives 1
+0  watch tune_on 1
+25 trace trace.txt
+26 down 0
+26.5 up 0
+28 down 1
+28.6 up 1
+# the way out that ends level 1 is in room 1, on the right
+33 poke back_room 0 01
+33 poke back_top 0 00
+33 poke back_x 0 d8
+33 poke back_y 0 ab00
+33 poke levels_done 0 04
+33 poke dying 0 ff
+33 poke fallen 0 ff
+34 snap way_out
+34.2 down X
+38 up X
+36 snap bonus
+41 snap text1
+60 snap text2
+60 show score 6
+61 down ENTER
+61.4 up ENTER
+63 snap over

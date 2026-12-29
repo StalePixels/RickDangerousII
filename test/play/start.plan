@@ -1,0 +1,19 @@
+# The start, the menus, and the first steps in level 1.
+0  watch loaded 1
+0  watch level 1
+0  watch room 1
+0  watch lives 3
+12 snap boot
+20 snap title
+25 trace trace.txt
+26 down 0
+26.5 up 0
+31 snap select
+33 down 1
+33.5 up 1
+36 snap play1
+37 down X
+39 snap play2
+40 up X
+41 show px 1
+42 snap play3

@@ -1,0 +1,6 @@
+# Run with DOWNLOAD=1: the start-up gets the original from the server.
+0 watch loaded 1
+14 snap connect
+25 snap get
+60 snap later
+95 snap end

@@ -1,0 +1,40 @@
+{
+ "regions": [
+  {"name": "main", "page": 51, "first": "0x6000", "pieces": [{"file": 1, "offset": 23040, "length": 3584}, {"file": 1, "offset": 26880, "length": 5120}, {"file": 1, "offset": 32256, "length": 5120}, {"file": 1, "offset": 37632, "length": 4608}]},
+  {"name": "level1", "page": 48, "first": "0xA800", "pieces": [{"file": 1, "offset": 77312, "length": 3072}, {"file": 1, "offset": 80640, "length": 5120}, {"file": 1, "offset": 86016, "length": 5120}, {"file": 1, "offset": 91392, "length": 5120}, {"file": 1, "offset": 96768, "length": 3328}]},
+  {"name": "level2", "page": 48, "first": "0xA800", "pieces": [{"file": 1, "offset": 105728, "length": 1536}, {"file": 1, "offset": 107520, "length": 5120}, {"file": 1, "offset": 112896, "length": 5120}, {"file": 1, "offset": 118272, "length": 5120}, {"file": 1, "offset": 123648, "length": 4864}]},
+  {"name": "level3", "page": 48, "first": "0xA800", "pieces": [{"file": 1, "offset": 134400, "length": 5120}, {"file": 1, "offset": 139776, "length": 5120}, {"file": 1, "offset": 145152, "length": 5120}, {"file": 1, "offset": 150528, "length": 5120}, {"file": 1, "offset": 155904, "length": 1280}]},
+  {"name": "level4", "page": 48, "first": "0xA800", "pieces": [{"file": 1, "offset": 162816, "length": 3584}, {"file": 1, "offset": 166656, "length": 5120}, {"file": 1, "offset": 172032, "length": 5120}, {"file": 1, "offset": 177408, "length": 5120}, {"file": 1, "offset": 182784, "length": 2816}]},
+  {"name": "level5", "page": 48, "first": "0xA800", "pieces": [{"file": 1, "offset": 191232, "length": 2048}, {"file": 1, "offset": 193536, "length": 5120}, {"file": 1, "offset": 198912, "length": 5120}, {"file": 1, "offset": 204288, "length": 5120}, {"file": 1, "offset": 209664, "length": 4352}]}
+ ],
+ "groups": [
+  {"name": "main", "region": "main", "page": 54, "pages": 0, "pictures": []},
+  {"name": "level1", "region": "level1", "page": 54, "pages": 2, "pictures": ["level1"]},
+  {"name": "level2", "region": "level2", "page": 54, "pages": 2, "pictures": ["level2"]},
+  {"name": "level3", "region": "level3", "page": 54, "pages": 2, "pictures": ["level3"]},
+  {"name": "level4", "region": "level4", "page": 54, "pages": 2, "pictures": ["level4"]},
+  {"name": "level5", "region": "level5", "page": 54, "pages": 2, "pictures": ["level5"]}
+ ],
+ "sets": [
+  {"name": "level1", "first": 0, "count": 128},
+  {"name": "level2", "first": 0, "count": 128},
+  {"name": "level3", "first": 0, "count": 128},
+  {"name": "level4", "first": 0, "count": 128},
+  {"name": "level5", "first": 0, "count": 128}
+ ],
+ "pictures": [
+  {"id": "level1/chars0", "region": "level1", "address": "0xA900", "kind": "bitmap", "width_bytes": 1, "height": 1024, "sets": ["level1"]},
+  {"id": "level1/chars1", "region": "level1", "address": "0xAd00", "kind": "bitmap", "width_bytes": 1, "height": 1024, "sets": ["level1"]},
+  {"id": "level2/chars0", "region": "level2", "address": "0xA900", "kind": "bitmap", "width_bytes": 1, "height": 1024, "sets": ["level2"]},
+  {"id": "level2/chars1", "region": "level2", "address": "0xAd00", "kind": "bitmap", "width_bytes": 1, "height": 1024, "sets": ["level2"]},
+  {"id": "level3/chars0", "region": "level3", "address": "0xA900", "kind": "bitmap", "width_bytes": 1, "height": 1024, "sets": ["level3"]},
+  {"id": "level3/chars1", "region": "level3", "address": "0xAd00", "kind": "bitmap", "width_bytes": 1, "height": 1024, "sets": ["level3"]},
+  {"id": "level4/chars0", "region": "level4", "address": "0xA900", "kind": "bitmap", "width_bytes": 1, "height": 1024, "sets": ["level4"]},
+  {"id": "level4/chars1", "region": "level4", "address": "0xAd00", "kind": "bitmap", "width_bytes": 1, "height": 1024, "sets": ["level4"]},
+  {"id": "level5/chars0", "region": "level5", "address": "0xA900", "kind": "bitmap", "width_bytes": 1, "height": 1024, "sets": ["level5"]},
+  {"id": "level5/chars1", "region": "level5", "address": "0xAd00", "kind": "bitmap", "width_bytes": 1, "height": 1024, "sets": ["level5"]}
+ ],
+ "data": [
+
+ ]
+}

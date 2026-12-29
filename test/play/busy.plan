@@ -1,0 +1,44 @@
+# The speed with every slot in use: late counts the frames without a new picture,
+# and passes goes up by 250 in 10 seconds.
+0  watch room 1
+25 trace trace.txt
+26 down 0
+26.5 up 0
+28 down 3
+28.6 up 3
+33 poke back_room 0 06
+33 poke back_top 0 08
+33 poke back_x 0 78
+33 poke back_y 0 8300
+33 poke lives 0 06
+33 poke dying 0 ff
+33 poke fallen 0 ff
+34 show late 2
+34 show passes 1
+34 show frames 1
+34 down X
+34.5 poke lives 0 06
+35.0 poke lives 0 06
+35.5 poke lives 0 06
+36.0 poke lives 0 06
+36.5 poke lives 0 06
+37.0 poke lives 0 06
+37.5 poke lives 0 06
+38.0 poke lives 0 06
+38.5 poke lives 0 06
+39.0 poke lives 0 06
+39.5 poke lives 0 06
+40.0 poke lives 0 06
+40.5 poke lives 0 06
+41.0 poke lives 0 06
+41.5 poke lives 0 06
+42.0 poke lives 0 06
+42.5 poke lives 0 06
+43.0 poke lives 0 06
+43.5 poke lives 0 06
+44 show late 2
+44 show passes 1
+44 show frames 1
+44 show objects 144
+44 show enemies 80
+44 snap busy

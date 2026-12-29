@@ -1,0 +1,66 @@
+# Level 2: some of its rooms.
+0  watch loaded 1
+0  watch room 1
+0  watch lives 1
+
+25 trace trace.txt
+26 down 0
+26.5 up 0
+28 down 2
+28.6 up 2
+36 poke back_room 0 01
+36 poke back_top 0 28
+36 poke back_x 0 78
+36 poke back_y 0 8300
+36 poke back_flying 0 00
+36 poke back_climb 0 00
+36 poke back_crouch 0 00
+36 poke lives 0 06
+36 poke dying 0 ff
+36 poke fallen 0 ff
+37.4 snap r1_40
+37.5 down Z
+38.6 snap r1_40b
+38.7 up Z
+39 poke back_room 0 04
+39 poke back_top 0 10
+39 poke back_x 0 78
+39 poke back_y 0 8300
+39 poke back_flying 0 00
+39 poke back_climb 0 00
+39 poke back_crouch 0 00
+39 poke lives 0 06
+39 poke dying 0 ff
+39 poke fallen 0 ff
+40.4 snap r4_16
+40.5 down X
+41.6 snap r4_16b
+41.7 up X
+42 poke back_room 0 06
+42 poke back_top 0 28
+42 poke back_x 0 3c
+42 poke back_y 0 8300
+42 poke back_flying 0 00
+42 poke back_climb 0 00
+42 poke back_crouch 0 00
+42 poke lives 0 06
+42 poke dying 0 ff
+42 poke fallen 0 ff
+43.4 snap r6_40
+43.5 down Z
+44.6 snap r6_40b
+44.7 up Z
+45 poke back_room 0 0a
+45 poke back_top 0 40
+45 poke back_x 0 50
+45 poke back_y 0 8300
+45 poke back_flying 0 00
+45 poke back_climb 0 00
+45 poke back_crouch 0 00
+45 poke lives 0 06
+45 poke dying 0 ff
+45 poke fallen 0 ff
+46.4 snap r10_64
+46.5 down X
+47.6 snap r10_64b
+47.7 up X
