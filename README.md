@@ -4,6 +4,18 @@ Rick is back, and so is the Fat Guy. This is a new engine for Rick Dangerous II,
 
 There is nothing of the original in this program. It reads the levels, the pictures, the texts and the music from the disk image, and does not start without it.
 
+<img src="docs/screenshots/fight.png" width="256" height="192" alt="Rick against the Fat Guy in his ship"> <img src="docs/screenshots/ice.png" width="256" height="192" alt="Rick and a flying snowball in the ice caverns"> <img src="docs/screenshots/title.png" width="256" height="192" alt="The title, with the choice of controls">
+
+## Get the game
+
+The game is on SPUN, the Next's package manager: [Rick Dangerous II Enhancer](https://spun.nextbestnetwork.com/catalogue/5u0bwq). On a Next with SPUN:
+
+```
+.spun get 5u0bwq
+```
+
+Or download the [zip](https://spun.nextbestnetwork.com/catalogue/5u0bwq/download) and copy its files to a folder on the SD card. The game's page is [www.stalepixels.com/dev/spooge/rick_dangerous_ii](https://www.stalepixels.com/dev/spooge/rick_dangerous_ii/).
+
 ## Play
 
 Put `RickDangerousII.nex` in a folder on the SD card and start it. When `Rick Dangerous 2.dsk` is not in the same folder, the program downloads it, if the Next is on a WiFi network. To put it there yourself, use the +3 disk image with 220160 bytes and the CRC32 `2D5AA66B`.
